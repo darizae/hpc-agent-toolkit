@@ -1,0 +1,27 @@
+# Example only. Replace every placeholder and verify site policy.
+[cluster]
+ssh_alias = "example-hpc"
+scheduler = "slurm"
+project_root = "/example/project"
+scratch_root = "/example/scratch"
+partition = "example-partition"
+account = "example-account"
+# Site limits must be discovered; these numbers are illustrative.
+max_array_concurrency = 4
+[runtime]
+python = "/example/project/env/bin/python"
+rscript = "/example/runtime/bin/Rscript"
+modules = []
+[resources.smoke]
+cpus_per_task = 2
+memory_gb = 8
+time_limit = "00:20:00"
+array_concurrency = 1
+[resources.fit]
+cpus_per_task = 4
+memory_gb = 64
+time_limit = "48:00:00"
+array_concurrency = 3
+[recovery]
+max_attempts = 2
+allow_automatic_recovery = false

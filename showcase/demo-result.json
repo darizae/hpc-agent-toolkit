@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "computed": [
+        "shard-00",
+        "shard-01"
+      ],
+      "reused": [],
+      "state": "simulated_interruption"
+    },
+    {
+      "attempt": 2,
+      "computed": [
+        "shard-02",
+        "shard-03"
+      ],
+      "reused": [
+        "shard-00",
+        "shard-01"
+      ],
+      "state": "finished"
+    }
+  ],
+  "evidence_note": "Actual local MCP demo result, with temporary workspace path omitted. Interruption simulated; scheduler not used.",
+  "fit": {
+    "intercept": 6.900826446281007,
+    "slope": 3.0016667824154455
+  },
+  "launch_fingerprint": "c30ef17dbdd280f21bc7388cf71368e05bf13a3d6cd5d5f7ecbbd1748950a03b",
+  "live_hpc": false,
+  "mode": "local-synthetic",
+  "total_rows": 120,
+  "validation": {
+    "expected_shards": 4,
+    "scheduler": "not_used",
+    "scientific_scope": "synthetic regression only",
+    "serial_reference": "matched",
+    "valid_shards": 4
+  }
+}

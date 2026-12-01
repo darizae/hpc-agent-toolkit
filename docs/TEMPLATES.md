@@ -1,0 +1,2 @@
+# Templates
+Use the [cluster profile](../templates/cluster-profile.example.toml), [launch plan](../templates/launch-plan.md), [launch manifest](../templates/launch-manifest.example.json), [task manifest](../templates/task-manifest.example.tsv), [task status](../templates/task-status.example.json), [recovery plan](../templates/recovery-plan.md) and [handoff](../templates/handoff.md) as starting points. They contain placeholders and are not executable production configs. Do not commit credentials or site-private paths. The current demo generates its own simplified manifest.

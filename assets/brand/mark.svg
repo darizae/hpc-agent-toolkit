@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">HPC Agent Toolkit mark</title><desc id="desc">A branching compute graph converges on a verified result.</desc>
+<rect x="4" y="4" width="120" height="120" rx="28" fill="#101D30"/>
+<rect x="5" y="5" width="118" height="118" rx="27" fill="none" stroke="#30455F" stroke-width="2"/>
+<path d="M64 29V44M30 58V44H98V58M30 76V91H98V76M64 76V91M64 91V102" fill="none" stroke="#55CFBE" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="64" cy="24" r="8" fill="#55CFBE"/>
+<rect x="20" y="56" width="20" height="20" rx="5" fill="#203B51" stroke="#55CFBE" stroke-width="2.5"/>
+<rect x="54" y="56" width="20" height="20" rx="5" fill="#203B51" stroke="#55CFBE" stroke-width="2.5"/>
+<rect x="88" y="56" width="20" height="20" rx="5" fill="#FFCA78" stroke="#FFCA78" stroke-width="2.5"/>
+<path d="M93 66L97 70L104 62" fill="none" stroke="#101D30" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="64" cy="104" r="7" fill="#55CFBE"/>
+</svg>

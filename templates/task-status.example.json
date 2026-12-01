@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "launch_id": "example-immutable-launch",
+  "stage_id": "fit",
+  "task_id": "fit-001",
+  "attempt": 1,
+  "scheduler": {
+    "job_id": null,
+    "array_index": 0,
+    "state": "unknown"
+  },
+  "status": "planned",
+  "started_at_utc": null,
+  "updated_at_utc": null,
+  "completed_at_utc": null,
+  "progress": {
+    "completed": 0,
+    "total": 1,
+    "unit": "models"
+  },
+  "cache": {
+    "key": null,
+    "state": "unchecked"
+  },
+  "outputs": [],
+  "warnings": [],
+  "error": null,
+  "science_status": "not_validated"
+}

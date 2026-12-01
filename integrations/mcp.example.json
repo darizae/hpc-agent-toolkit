@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hpc-research": {
+      "command": "/absolute/path/to/.venv/bin/hpc-agent-mcp",
+      "args": []
+    }
+  }
+}

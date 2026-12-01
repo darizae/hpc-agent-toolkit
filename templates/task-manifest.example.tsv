@@ -1,0 +1,3 @@
+task_id	stage_id	input_id	parameter_id	expected_output
+fit-001	fit	analysis-base	model-001	models/model-001.rds
+fit-002	fit	analysis-base	model-002	models/model-002.rds

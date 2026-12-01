@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "launch_id": "example-immutable-launch",
+  "scientific_spec": {
+    "path": "specs/analysis.md",
+    "sha256": "REPLACE",
+    "seed": 42
+  },
+  "source": {
+    "revision": "REPLACE",
+    "bundle_sha256": "REPLACE",
+    "dirty_state": "unknown"
+  },
+  "inputs": [
+    {
+      "id": "analysis-base",
+      "root_key": "project-data",
+      "relative_path": "input.parquet",
+      "sha256": "REPLACE",
+      "schema_version": 1
+    }
+  ],
+  "runtime": {
+    "profile": "example",
+    "actual_environment_digest": null
+  },
+  "stages": [
+    {
+      "id": "smoke",
+      "dependencies": [],
+      "resource_profile": "smoke",
+      "task_manifest": "task_manifests/smoke.tsv"
+    },
+    {
+      "id": "fit",
+      "dependencies": [
+        "smoke"
+      ],
+      "resource_profile": "fit",
+      "task_manifest": "task_manifests/fit.tsv"
+    },
+    {
+      "id": "aggregate",
+      "dependencies": [
+        "fit"
+      ],
+      "resource_profile": "smoke",
+      "task_manifest": "task_manifests/aggregate.tsv"
+    }
+  ],
+  "approval": {
+    "state": "not_approved"
+  },
+  "attempts": [],
+  "validation": {
+    "scheduler": "unknown",
+    "artifacts": "not_validated",
+    "science": "not_validated"
+  }
+}
